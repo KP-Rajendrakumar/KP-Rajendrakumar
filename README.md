@@ -9,7 +9,7 @@ I'm a B.Tech Biotechnology student at SRM Institute of Science and Technology, K
 - Computational biology
 
 ## Featured project
-[Candida utilis Bioprocess Analysis](https://github.com/Rajendrakumar10-max/candida-utilis-bioprocess-analysis)
+[Candida utilis Bioprocess Analysis](https://github.com/KP-Rajendrakumar/candida-utilis-bioprocess-analysis)
 
 An exploratory analysis of experimental cultivation data to understand biomass and protein production using Python and Google Colab.
 
