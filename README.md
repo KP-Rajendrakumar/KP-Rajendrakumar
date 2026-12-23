@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm K.P. Rajendrakumar 👋
 
-<!--
-**Rajendrakumar10-max/Rajendrakumar10-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Biotechnology student at SRM Institute of Science and Technology, Kattankulathur. I'm interested in interdisciplinary research and exploring how technology and data analysis can contribute to biotechnology.
 
-Here are some ideas to get you started:
+## Research interests
+- Industrial biotechnology
+- Bioprocess development
+- Scientific data analysis
+- Computational biology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+[Candida utilis Bioprocess Analysis](https://github.com/Rajendrakumar10-max/candida-utilis-bioprocess-analysis)
+
+An exploratory analysis of experimental cultivation data to understand biomass and protein production using Python and Google Colab.
+
+## Currently learning
+- Python and scientific data analysis
+- Statistical methods
+- Git and GitHub
+
+## Connect with me
+[LinkedIn](https://www.linkedin.com/in/k-p-rajendrakumar-373203413)
